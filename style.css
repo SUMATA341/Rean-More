@@ -1,0 +1,10 @@
+
+ul :first-child::marker {
+  color: red;
+}
+li:last-child::marker {
+  color: blue;
+}
+li:nth-child(even)::marker {
+  color: green;
+}
